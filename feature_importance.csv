@@ -1,0 +1,19 @@
+Feature Name,Importance Score
+car_age,0.2950521110017397
+km_driven_log,0.00107231335081113
+km_per_year,0.002195589571856559
+mileage_kmpl,0.011898402946510267
+engine_cc,0.010693366121148658
+max_power_bhp,0.5790281486665056
+torque_nm,0.07169800475019289
+seats,0.0004190764581273392
+power_per_cc,0.006043210293806863
+owner_rank,0.0001342262976726787
+fuel_Diesel,0.0
+fuel_LPG,0.0
+fuel_Petrol,0.0
+seller_type_Individual,0.003725054153049318
+seller_type_Trustmark Dealer,0.0
+transmission_Manual,0.0010430084072536793
+brand_tier_Luxury,0.01647244460579697
+brand_tier_Mainstream,0.0005250433755282286
